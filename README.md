@@ -19,12 +19,14 @@ Identifies Operators
 Identifies Special Characters
 Displays tokenized output
 Detects common lexical errors
+
 Files
 
 main.c - Main function
 lexical.c - Lexer implementation
 lexical.h - Function declarations and data structures
 input.c - Sample input file
+
 How to Compile
 
 gcc main.c lexical.c
@@ -46,6 +48,7 @@ Enumerations
 String Handling
 Character Handling (ctype.h)
 Compiler Design Basics
+
 Author
 
 Rosna Shaji
